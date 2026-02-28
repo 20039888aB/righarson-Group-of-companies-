@@ -1,0 +1,3 @@
+# This file keeps the images folder in git
+# Actual images should not be committed to git (too large)
+
